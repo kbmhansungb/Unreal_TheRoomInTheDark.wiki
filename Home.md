@@ -1,6 +1,1 @@
-Welcome to the Unreal_TheRoomInTheDark wiki!
-
-* Code : 
-* Graphics : 
-* Proposal : 
-* Document : 
+만드는 데 있어 어떻게 만들지와, 어느 부분을 고려해야 하는지 결정하는데 먼저 [어떻게 만드는가]()를 읽을 필요가 있습니다.
