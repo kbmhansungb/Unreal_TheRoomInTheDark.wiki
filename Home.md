@@ -1,1 +1,1 @@
-만드는 데 있어 어떻게 만들지와, 어느 부분을 고려해야 하는지 결정하는데 먼저 [어떻게 만드는가]()를 읽을 필요가 있습니다.
+만드는 데 있어 어떻게 만들지와, 어느 부분을 고려해야 하는지 결정하는데 먼저 [어떻게 만드는가](https://github.com/kbmhansungb/Unreal_TheRoomInTheDark/wiki/%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%95%BC-%ED%95%98%EB%8A%94%EA%B0%80)를 읽을 필요가 있습니다.
