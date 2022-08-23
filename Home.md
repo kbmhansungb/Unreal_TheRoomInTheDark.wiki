@@ -1,7 +1,7 @@
 만드는 데 있어 어떻게 만들지와, 어느 부분을 고려해야 하는지 결정하는데 먼저 [어떻게 만드는가](https://github.com/kbmhansungb/Unreal_TheRoomInTheDark/wiki/%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%95%BC-%ED%95%98%EB%8A%94%EA%B0%80)가 필요합니다. 그 다음 보다 세부적인 필요를 결정하기 위해 [스토리](https://github.com/kbmhansungb/Unreal_TheRoomInTheDark/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC)가 필요합니다. 레벨에 배치된 엑터를 만들기 위해서 [레벨 관리](https://github.com/kbmhansungb/Unreal_TheRoomInTheDark/wiki/%EB%A0%88%EB%B2%A8-%EA%B4%80%EB%A6%AC)가 필요합니다.
 
 
-## 이름 및 폴더
+## 규칙
 
 <details><summary>1. 기존에 있는 폴더와 이름은 작업하면서 바꾸지 않습니다.</summary>
 <div markdown="1">
