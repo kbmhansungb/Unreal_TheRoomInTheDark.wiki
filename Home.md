@@ -21,10 +21,14 @@
 
 </div></details>
 
-**CPP**
+<details><summary>3. 네이티브 클래스의 경우, (책임) + (주요 부모 클래스)의 이름으로 정리합니다.</summary>
+<div markdown='1'>
 
-1. 플러그인또는 엔진 컨텐츠 단위로
-2. Responsibility(책임) + Class(주요 부모 클래스)의 이름으로 정리합니다.
+플러그인또는 엔진 컨텐츠 단위로 Responsibility(책임) + Class(주요 부모 클래스)의 이름으로 정리합니다.
+
+예를 들면, `TestActor`, `ConCharacter`등의 이름을 붙일 수 있습니다.
+
+</div></details>
 
 **블루프린트 폴더**
 
