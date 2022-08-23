@@ -3,7 +3,7 @@
 
 ## 규칙
 
-<details><summary>1. 기존에 있는 폴더와 이름은 작업하면서 바꾸지 않습니다.</summary>
+<details><summary>기존에 있는 폴더와 이름은 작업하면서 바꾸지 않습니다.</summary>
 <div markdown="1">
 
 이름 규칙이 없을 때, 만들어 졌거나, 달라진 경우 이름이 틀린 경우가 있습니다. 이 때 규칙에 맞게 바꾼다면, 래퍼런스를 고치기 굉장히 힘듭니다...
@@ -13,7 +13,7 @@
 
 </div></details>
 
-<details><summary>2. 1의 이유로, 플러그인의 경우 플러그인의 이름 규칙을 따릅니다.</summary>
+<details><summary>위의 이유로, 플러그인의 경우 플러그인의 이름 규칙을 따릅니다.</summary>
 <div markdown="1">
 
 * Horror플러그인들의 경우 접두사로 Horror를 이용합니다.
@@ -21,7 +21,7 @@
 
 </div></details>
 
-<details><summary>3. 네이티브 클래스의 경우, (책임) + (주요 부모 클래스)의 이름으로 정리합니다.</summary>
+<details><summary>네이티브 클래스의 경우, (책임) + (주요 부모 클래스)의 이름으로 정리합니다.</summary>
 <div markdown='1'>
 
 플러그인또는 엔진 컨텐츠 단위로 Responsibility(책임) + Class(주요 부모 클래스)의 이름으로 정리합니다.
@@ -30,7 +30,7 @@
 
 </div></details>
 
-<details><summary>4. 리소스 확장이 아닌 블루프린트 클래스의 경우 접미사로 Blueprint를 붙입니다.</summary>
+<details><summary>리소스 확장이 아닌 블루프린트 클래스의 경우 접미사로 Blueprint를 붙입니다.</summary>
 <div markdown="1">
 
 예를 들어 네이티브 `Cube`클래스를 상속받은 블루프린트 클래스인 경우 이름을 `CubeBlueprint`로 작성합니다.
