@@ -30,7 +30,7 @@
 
 </div></details>
 
-<details><summary>4. 블루프린트 클래스의 경우 접미사로 Blueprint를 붙입니다.</summary>
+<details><summary>4. 리소스 확장이 아닌 블루프린트 클래스의 경우 접미사로 Blueprint를 붙입니다.</summary>
 <div markdown="1">
 
 예를 들어 네이티브 `Cube`클래스를 상속받은 블루프린트 클래스인 경우 이름을 `CubeBlueprint`로 작성합니다.
